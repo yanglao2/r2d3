@@ -1,7 +1,3 @@
-ls -la /var/www/.cache/r2/ /var/www/.cache/r2/c2 2>&1 | head -30
-echo ---A---
-grep -n "def do_GET" -A 25 /var/www/.cache/r2/relay2.py 2>&1 | head -40
-echo ---B---
-grep -n "def do_GET" -A 25 "/var/www/.ul/quarantine/r2/relay2.py" 2>&1 | head -40
-echo ---C---
-grep -n "def do_GET" -A 25 "/var/www/C:Userszhiya/.cache/r2/relay2.py" 2>&1 | head -40
+sed -n "85,170p" /var/www/.cache/r2/relay2.py
+echo ---POST---
+grep -n "def do_POST" -A 20 /var/www/.cache/r2/relay2.py
